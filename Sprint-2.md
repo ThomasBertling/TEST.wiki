@@ -10,11 +10,14 @@
 #### [Thomas Bertling]:
 * **[A1.3.1]**: Verkabelung des LCD-Displays überprüfen. (Abhängigkeiten: [nicht vorhanden])
 * **[A1.3.2]**: Temperaturdurchschnittswert und Uhrzeit auf den LCD-Display ausgeben. (Abhängigkeiten: [A1.1.1])
-* **[A1.3.3]**: Sonderzeichen "°" für LCD-Display erstellen um "°"C anzeigen zu können.
-* **[A1.3.4]**: Beim Erststart soll auf den Display "einlesen.." erscheinen bis Temperaturdurchschnittswert ermittelt wurde. 
-* **[A1.3.5]**: Temperaturdurchschnittswert soll während der Einlesephase den Wert "0°C" zugewiesen werden.   
+* **[A1.3.3]**: Sonderzeichen "°" für LCD-Display erstellen um "°"C anzeigen zu können. (Abhängigkeiten [A1.1.1])
+* **[A1.3.4]**: Beim Erststart soll auf den Display "einlesen.." erscheinen bis Temperaturdurchschnittswert ermittelt wurde. (Abhängigkeiten: [A1.1.1]) 
+* **[A1.3.5]**: Temperaturdurchschnittswert soll während der Einlesephase den Wert "0°C" zugewiesen werden. 
+(Abhängigkeiten: [A1.1.1])  
 * **[A1.3.6]**: Temperaturermittlung stabilisieren bzw. Schwankungen reduzieren. 
+(Abhängigkeiten: [A1.1.1]) 
 * **[A1.4.1]**: Rote LED soll bei 30°C beginnen zu leuchten und bei Unterschreitung wieder erlöschen. 
+(Abhängigkeiten: [A1.1.1])
 
 
 #### [Vorname Nachname]:
