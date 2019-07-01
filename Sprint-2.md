@@ -31,15 +31,26 @@
 
 ***
 
-# Sprintabschluss-Meeting  ([Datum])
+# Sprintabschluss-Meeting  (23.06.2019)
 ### Anwesende Gruppenmitglieder 
- 1. [Vorname Nachname]
- 2. [Vorname Nachname]
- 3. [Vorname Nachname]
- 4. [Vorname Nachname]
+ 1. [Thomas Bertling]
+ 2. [Jannik Sehle]
+ 3. [Malte Rutz]
+ 4. [Loic Saha]
 
 ## Projektstatus
-### User-Story 1 - [abgeschlossen]
+### User-Story 1 - [in Bearbeitung]
+* **[A1.3.1]:** [abgeschlossen] 
+* **[A1.3.2]:** [abgeschlossen] 
+* **[A1.3.3]:** [abgeschlossen] 
+* **[A1.3.4]:** [abgeschlossen] 
+* **[A1.3.5]:** [abgeschlossen] 
+* **[A1.3.6]:** [abgeschlossen] 
+* **[A1.4.1]:** [nicht begonnen]
+* **[Z.1.3]:** [abgeschlossen] ([c203f99](https://github.com/TUBSAPISS2019/pm-frenchcore/commit/c203f999f66f9c3ad3e9be5d59cde3e0714ed09f))
+
+
+
 ### User-Story 2 - [abgeschlossen]
 * **[Z.2.1]:** [abgeschlossen] ([Revisionsnummer])
 * **[Z.2.2]:** [abgeschlossen] ([Revisionsnummer])

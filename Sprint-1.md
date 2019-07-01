@@ -1,25 +1,20 @@
 ﻿# Sprintplanung (23.04.2019)
 
-> Die unten angegebenen Abhängigkeiten beschreiben Aufgaben, die
-> abgeschlossen sein müssen, damit die zugeteilte Aufgabe begonnen
-> werden kann.
-> 
-> **Aufgabennummerierung:**   A.`Userstory`.`Zielkriterium`.`Aufgabennummer`
 
 ### Anwesende Gruppenmitglieder 
 #### [Thomas Bertling]:
 * **[A1.1.1]**: Temperatursensor nach Herstellervorgaben verkabeln und am Funduino anschließen. 
 (Abhängigkeiten: [nicht vorhanden])
 * **[A1.1.2]**: Echtzeituhr nach Herstellervorgaben verkabeln und am Funduino anschließen. 
-(Abhängigkeiten: [A1.1.1])
+(Abhängigkeiten: [nicht vorhanden])
 * **[A1.1.3]**: Temperatursensorausgabe und Echtzeituhr über serielle Ausgabe testen.
-(Abhängigkeiten: [A1.1.1])
+(Abhängigkeiten: [A1.1.1] / [A1.1.2])
 * **[A1.2.1]**: Temperatursensorsignal in ein Temperaturwert umrechnen.
-(Abhängigkeiten: [A1.1.1])
+(Abhängigkeiten: [A1.1.3])
 * **[A1.2.2]**: Einen Temperaturdurchschnittswert bilden von einer bestimmten Anzahl an Messungen. 
-(Abhängigkeiten: [A1.1.1])  
+(Abhängigkeiten: [A1.2.1])  
 * **[A1.2.3]**: Temperaturdurchschnittswert plus Uhr seriell ausgeben.
-(Abhängigkeiten: [A1.1.1]) 
+(Abhängigkeiten: [A1.1.2] / [A1.2.2]) 
 
 #### [Vorname Nachname]:
 * **[A2.1.1]**: [Formulierung der Aufgabe A2.1.1] (Abhängigkeiten: [nicht vorhanden])
@@ -42,12 +37,12 @@ vorhanden])
 * **[A4.3.1]**: Reglerwert in Drehzahl vom Lüfter umrechnen.
 * **[A4.3.2]**: Drehzahl auf LCD-Display ausgeben.
 
-# Sprintabschluss-Meeting  ([Datum])
+# Sprintabschluss-Meeting  (24.05.2019)
 ### Anwesende Gruppenmitglieder 
- 1. [Vorname Nachname]
- 2. [Vorname Nachname]
- 3. [Vorname Nachname]
- 4. [Vorname Nachname]
+ 1. [Thomas Bertling]
+ 2. [Jannik Sehle]
+ 3. [Malte Rutz]
+ 4. [Loic Saha]
 
 ## Projektstatus
 ### User-Story 1 - [in Bearbeitung]

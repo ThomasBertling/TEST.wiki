@@ -6,7 +6,7 @@ Als Hausmeister möchte ich, dass die Umgebungstemperatur und Uhrzeit ermittelt 
 
 * Z1.1: Die Temperatursensor wird automatisch eingelesen und die Uhrzeit wird ermittelt.
 * Z1.2: Aus dem Signal des Temperatursensors wird ein Temperaturdurchschnittswert ermittelt. 
-* Z1.3: Temperatur und Uhrzeit werden auf ein Display angezeigt.
+* Z1.3: Temperaturdurchschnittswert und Uhrzeit werden auf ein Display angezeigt.
 * Z1.4: Rote LED leuchtet bei Überschreiten einer kritischen Temperatur.
 
 ## User Story 2 (Jannik Sehle)
@@ -29,7 +29,7 @@ Als Hausmeister der TU Braunschweig möchte ich eine manuelle Regelung eines Lü
 ### Zielkriterien
 
 * Z3.1: Regelung des Lüfter-Systems mit Hilfe eines Potentiometers zwischen 0% und 100%
-* Z3.2: Einbinden eines Feuchtigkeitssensors für weitere Informationen über die vorhandene Luftmasse
+* Z3.2: Einbinden eines Feuchtigkeitssensors für weitere Informationen über die vorhandene Luftmasse + Anzeige der Feuchtigkeit auf LCD-Display
 * Z3.3: Integrieren eines Tasters und ein Anzeigeelement um zwischen automatik und manuell zu wechseln
 * Z3.4: Einbau eines Tasters, der es ermöglicht eine Wunschtemperatur für den Automatikbetrieb einzustellen
 

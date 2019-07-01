@@ -106,7 +106,7 @@
 * [...]
 
 
-# 4. Sprintmeeting (21.04.2019)
+# 4. Sprintmeeting (21.05.2019)
 ## Anwesende Gruppenmitglieder 
 
 ### [Thomas Bertling]:
@@ -142,7 +142,7 @@
 * [...]
 
 
-# 5. Sprintmeeting (29.05.2019)
+# 5. Sprintmeeting (29.05.2019) - 2. Sprint 
 ## Anwesende Gruppenmitglieder 
 
 ### [Thomas Bertling]:
@@ -222,9 +222,9 @@
 ##### Bearbeitet
 * [A.1.3.4]
 ##### Geplant
+* [A.1.3.6]
 * [A.1.3.5]
 * [A.1.4.1]
-
 
 ### [Vorname Nachname]:
 ##### Bearbeitet
@@ -252,53 +252,54 @@
 
 
 # 8. Sprintmeeting (19.06.2019)
-## Anwesende Gruppenmitglieder 
+# Anwesende Gruppenmitglieder 
 
 ### [Thomas Bertling]:
 ##### Bearbeitet
+* [A.1.3.6]
 * [A.1.3.5]
+##### Geplant
 * [A.1.4.1]
-##### Geplant
-* [A.1.3.6]
-##### Aufgetretenes Problem:
-* rote LED beginnt bei 30°C etwas zu flackern.
-
-
-### [Vorname Nachname]:
-##### Bearbeitet
-* [...]
-##### Geplant
-* [...]
-##### Aufgetretene Probleme (optional)
-* [...]
-
-### [Vorname Nachname]:
-##### Bearbeitet
-* [...]
-##### Geplant
-* [...]
-##### Aufgetretene Probleme (optional)
-* [...]
-
-### [Vorname Nachname]:
-##### Bearbeitet
-* [...]
-##### Geplant
-* [...]
-##### Aufgetretene Probleme (optional)
-* [...]
-
-# 9. Sprintmeeting (27.06.2019)
-## Anwesende Gruppenmitglieder 
-
-### [Thomas Bertling]:
-##### Bearbeitet
-* [A.1.3.6]
-##### Geplant
-* [A.1.4.2]
 ##### Aufgetretenes Problem:
 * Referenzspannungspin des Fundunino wurde nicht mit 3.3V Spannung versorgt, das Kabel musste gesetzt werden.
 
+
+
+### [Vorname Nachname]:
+##### Bearbeitet
+* [...]
+##### Geplant
+* [...]
+##### Aufgetretene Probleme (optional)
+* [...]
+
+### [Vorname Nachname]:
+##### Bearbeitet
+* [...]
+##### Geplant
+* [...]
+##### Aufgetretene Probleme (optional)
+* [...]
+
+### [Vorname Nachname]:
+##### Bearbeitet
+* [...]
+##### Geplant
+* [...]
+##### Aufgetretene Probleme (optional)
+* [...]
+
+# 9. Sprintmeeting (27.06.2019) - 3 Sprint
+## Anwesende Gruppenmitglieder 
+
+### [Thomas Bertling]:
+##### Bearbeitet
+* [A.1.4.1]
+##### Geplant
+* [A.1.4.2]
+##### Aufgetretenes Problem:
+* rote LED beginnt bei 30°C etwas zu flackern.
+
 ### [Vorname Nachname]:
 ##### Bearbeitet
 * [...]
@@ -324,7 +325,7 @@
 * [...]
 
 
-# 10. Sprintmeeting (04.07.2019)
+# 10. Sprintmeeting (04.07.2019) - 3.Sprint abgeschlossen
 ## Anwesende Gruppenmitglieder 
 
 ### [Thomas Bertling]:
